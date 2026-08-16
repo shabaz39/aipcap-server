@@ -1,0 +1,51 @@
+# Core Framework
+fastapi
+uvicorn[standard]
+gunicorn
+
+# Database & ORM
+sqlalchemy
+alembic
+asyncpg
+psycopg2-binary
+
+# Redis & Caching
+redis
+
+# Vector Database
+lancedb
+openai
+tiktoken
+
+# Document Processing
+docling
+pandas
+numpy
+pillow
+
+# File Handling
+python-multipart
+aiofiles
+
+# Background Jobs
+celery
+
+# Validation & Serialization - Let pip resolve these
+pydantic
+pydantic-settings
+
+# Utilities
+python-dotenv
+python-jose[cryptography]
+passlib[bcrypt]
+httpx
+requests
+
+# Monitoring & Logging
+structlog
+sentry-sdk[fastapi]
+prometheus-client
+
+# Development
+rich
+typer
